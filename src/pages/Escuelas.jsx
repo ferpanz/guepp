@@ -35,7 +35,7 @@ const colors={
 
 const loginData = [
   { username: "inspeccion", password: "secundaria" },
-  { username: "ipem.288", password: "secundaria" }
+  { username: "miescuela", password: "secundaria" }
 ]
 
 const Escuelas = () => {
@@ -57,7 +57,7 @@ const Escuelas = () => {
 
   if (!isLoggedIn) {
     return (
-      <div className='p-3 mt-5' style={{display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+      <div className='p-3 mt-5 d-flex justify-content-center align-items-center'>
         <div className="modal-content" style={{ width: '100%', maxWidth: '420px' }}>
           <div className="modal-header">
             <h5 className="modal-title text-black mb-3">Iniciar Sesión</h5>
