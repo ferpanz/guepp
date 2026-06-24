@@ -16,6 +16,7 @@ import FarmaciasPonte from "../pages/FarmaciasPonte";
 import GlaciarCordobes from "../pages/GlaciarCordobes";
 import Cecisa from "../pages/Cecisa";
 import CongRio from "../pages/CongRio";
+import Gama from "../pages/Gama";
 
 
 export const router = createBrowserRouter([
@@ -86,5 +87,9 @@ export const router = createBrowserRouter([
     {
         path: "/cong-rio",
         element: <CongRio />
+    },
+    {
+        path: "/gama",
+        element: <Gama />
     }
 ]);
