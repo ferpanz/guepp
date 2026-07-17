@@ -14,6 +14,7 @@ const clientes = [
   { nombre: "Green Clover", folder: "greenclover", card: "/greenclover" },
   { nombre: "CECISA", folder: "cecisa", card: "/cecisa" },
   { nombre: "Cong-Río", folder: "cong-rio", card: "/cong-rio" },
+  { nombre: "GAMA Indumentaria", folder: "gama", card: "/gama" },
 ];
 
 const logoUrl = (folder) =>
