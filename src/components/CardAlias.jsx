@@ -38,7 +38,7 @@ const CardAlias = ({ datos = {}, colors = {} }) => {
     <div className="container mt-4">
       <div className="row justify-content-center">
         <div className="col-12 col-md-6 col-lg-5">
-          <div className="card mb-4 shadow-sm">
+          <div className="card mb-4 shadow-lg">
             <div
               className="card-body"
               style={cardbody ? { backgroundColor: cardbody } : undefined}

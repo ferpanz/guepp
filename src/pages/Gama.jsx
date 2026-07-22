@@ -12,10 +12,10 @@ import Clientes from '../components/Clientes'
 
 const datos={
   negocio:"GAMA Indumentaria",
-  descripcion:"Ropa exclusiva para el caballero que se quiera ver bonito.",
-  nombre:"Omar Spaccesi",
-  alias:"despuesvemos",
-  cvu:"0000003100089540732550"  
+  descripcion:"El estilo es una decisión. GAMA es la elección.",
+  nombre:"Omar Hipolito Spaccesi",
+  alias:"omarspa67",
+  cvu:"0000003100039073925121"  
 }
 
 const redes={
