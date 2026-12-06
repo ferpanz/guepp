@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900;1000&family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
+
+.guepp-homepage {
+  --orange: #ff6418;
+  --orange-dark: #e9510b;
+  --ink: #172337;
+  --muted: #657080;
+  --cream: #fffaf5;
+  --line: #eee5dc;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Nunito Sans", sans-serif;
+}
+
+:root:has(.guepp-homepage) {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+.guepp-homepage h1,
+.guepp-homepage h2,
+.guepp-homepage h3,
+.guepp-homepage .brand {
+  font-family: Nunito, sans-serif;
+  font-weight: 900;
+  letter-spacing: -.045em;
+}
+
+.guepp-homepage a {
+  text-decoration: none;
+}
+
+.guepp-homepage .text-orange {
+  color: var(--orange) !important;
+}
+
+.guepp-homepage .section {
+  padding: 5rem 0;
+  scroll-margin-top: 88px;
+}
+
+.guepp-homepage .kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  color: var(--orange-dark);
+  font-size: .78rem;
+  font-weight: 900;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.guepp-homepage .kicker::before {
+  width: 32px;
+  height: 4px;
+  border-radius: 9px;
+  background: var(--orange);
+  content: "";
+}
+
+.guepp-homepage .section-title {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.05;
+}
+
+.guepp-homepage .lead-copy {
+  max-width: 650px;
+  color: var(--muted);
+}
+
+.guepp-homepage .site-nav {
+  border-bottom: 1px solid var(--line);
+  background: rgb(255 250 245 / 93%);
+  backdrop-filter: blur(14px);
+}
+
+.guepp-homepage .navbar {
+  min-height: 80px;
+}
+
+.guepp-homepage .brand {
+  color: var(--ink);
+  font-size: 2.5rem;
+  letter-spacing: -.09em;
+  line-height: 1;
+}
+
+.guepp-homepage .brand .bang {
+  color: var(--orange);
+}
+
+.guepp-homepage .nav-link {
+  color: var(--ink) !important;
+  font-weight: 800;
+}
+
+.guepp-homepage .nav-link:hover {
+  color: var(--orange) !important;
+}
+
+.guepp-homepage .btn-guepp {
+  border: 1px solid var(--orange);
+  border-radius: 999px;
+  background: var(--orange);
+  padding: .8rem 1.35rem;
+  color: white;
+  font-weight: 900;
+  box-shadow: 0 8px 22px #ff641833;
+}
+
+.guepp-homepage .btn-guepp:hover {
+  border-color: var(--orange-dark);
+  background: var(--orange-dark);
+  color: white;
+}
+
+.guepp-homepage .btn-outline-guepp {
+  border: 1.5px solid var(--orange);
+  border-radius: 999px;
+  padding: .75rem 1.2rem;
+  color: var(--ink);
+  font-weight: 900;
+}
+
+.guepp-homepage .btn-outline-guepp:hover {
+  background: var(--orange);
+  color: white;
+}
+
+.guepp-homepage .hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 620px;
+  align-items: center;
+  overflow: hidden;
+  padding: 4rem 0 5rem;
+}
+
+.guepp-homepage .hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 42%;
+  background: linear-gradient(90deg, var(--cream), #fffaf51a 40%, #17233712), url("https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1800&q=85") center / cover;
+  content: "";
+}
+
+.guepp-homepage .hero::after {
+  position: absolute;
+  z-index: -1;
+  right: -90px;
+  bottom: 0;
+  width: 360px;
+  height: 100px;
+  border-radius: 100% 0 0;
+  background: #ffd5b9;
+  content: "";
+}
+
+.guepp-homepage .hero-logo {
+  margin-bottom: 1.5rem;
+  font-size: clamp(5rem, 11vw, 9.5rem);
+  letter-spacing: -.105em;
+  line-height: .8;
+}
+
+.guepp-homepage .hero h1 {
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  line-height: 1.04;
+}
+
+.guepp-homepage .hero-copy {
+  max-width: 590px;
+}
+
+.guepp-homepage .hero-description {
+  max-width: 490px;
+  color: #394456;
+  font-size: 1.2rem;
+}
+
+.guepp-homepage .hero-note {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.guepp-homepage .hero-note i {
+  color: var(--orange);
+  font-size: 1.2rem;
+}
+
+.guepp-homepage .service-card {
+  height: 100%;
+  border: 0;
+  border-radius: 1.35rem;
+  padding: 1.65rem;
+  transition: .25s;
+}
+
+.guepp-homepage .service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 50px #17233714;
+}
+
+.guepp-homepage .service-icon {
+  display: grid;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1.3rem;
+  place-items: center;
+  border-radius: 18px;
+  color: var(--ink);
+  font-size: 1.9rem;
+}
+
+.guepp-homepage .service-card h3 {
+  font-size: 1.35rem;
+}
+
+.guepp-homepage .service-card p {
+  min-height: 76px;
+  color: #465265;
+}
+
+.guepp-homepage .service-card a {
+  color: var(--orange-dark);
+  font-weight: 900;
+}
+
+.guepp-homepage .web {
+  background: #ffe2d5;
+}
+
+.guepp-homepage .web .service-icon {
+  background: #ffc6ae;
+}
+
+.guepp-homepage .store {
+  background: #deedff;
+}
+
+.guepp-homepage .store .service-icon {
+  background: #c6ddfa;
+}
+
+.guepp-homepage .data {
+  background: #e9f2d6;
+}
+
+.guepp-homepage .data .service-icon {
+  background: #d7e9b6;
+}
+
+.guepp-homepage .advice {
+  background: #eee4fa;
+}
+
+.guepp-homepage .advice .service-icon {
+  background: #dfcef4;
+}
+
+.guepp-homepage .approach {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: var(--ink);
+  padding: clamp(2rem, 5vw, 4rem);
+  color: white;
+}
+
+.guepp-homepage .approach::after {
+  position: absolute;
+  right: 2rem;
+  bottom: -5rem;
+  pointer-events: none;
+  color: #ffffff0b;
+  content: "G!";
+  font: 1000 18rem / 1 Nunito, sans-serif;
+}
+
+.guepp-homepage .approach p {
+  max-width: 760px;
+  color: #d5dce6;
+  font-size: 1.1rem;
+}
+
+.guepp-homepage .highlight {
+  color: #ff9a63;
+}
+
+.guepp-homepage .project-card {
+  display: block;
+  height: 100%;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  overflow: hidden;
+  background: white;
+  color: inherit;
+  transition: .25s;
+}
+
+.guepp-homepage .project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 50px #17233714;
+}
+
+.guepp-homepage .project-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.guepp-homepage .project-body {
+  padding: 1.05rem 1.1rem 1.2rem;
+}
+
+.guepp-homepage .project-type {
+  color: var(--orange-dark);
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.guepp-homepage .project-card h3 {
+  margin: .4rem 0;
+  font-size: 1.2rem;
+}
+
+.guepp-homepage .project-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+.guepp-homepage .project-arrow {
+  color: var(--orange);
+  font-size: 1.2rem;
+}
+
+.guepp-homepage .card-feature {
+  border: 1px solid #f1dfd2;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, #fff0e7, #fffaf5);
+  padding: 2rem;
+}
+
+.guepp-homepage .card-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border-radius: 17px;
+  background: var(--orange);
+  color: white;
+  font-size: 1.7rem;
+}
+
+.guepp-homepage .contact-band {
+  border-radius: 1.7rem;
+  background: var(--ink);
+  padding: clamp(2rem, 4vw, 3.2rem);
+  color: white;
+}
+
+.guepp-homepage .contact-band p {
+  max-width: 620px;
+  color: #d8dfeb;
+}
+
+.guepp-homepage footer {
+  border-top: 1px solid var(--line);
+}
+
+.guepp-homepage .social {
+  display: inline-grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f1ebe5;
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+
+.guepp-homepage .social:hover {
+  background: var(--orange);
+  color: white;
+}
+
+.guepp-homepage .back-top {
+  position: fixed;
+  z-index: 1000;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--orange);
+  color: white;
+  box-shadow: 0 10px 30px #17233725;
+}
+
+@media (max-width: 991.98px) {
+  .guepp-homepage .hero {
+    min-height: auto;
+    padding: 4rem 0;
+  }
+
+  .guepp-homepage .hero::before {
+    inset: 0;
+    opacity: .18;
+    background-image: linear-gradient(90deg, var(--cream), #fffaf5b8), url("https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=80");
+  }
+
+  .guepp-homepage .hero-logo {
+    font-size: clamp(5rem, 18vw, 8rem);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .guepp-homepage .section {
+    padding: 4rem 0;
+  }
+
+  .guepp-homepage .navbar {
+    min-height: 70px;
+  }
+
+  .guepp-homepage .brand {
+    font-size: 2.15rem;
+  }
+
+  .guepp-homepage .hero {
+    padding: 3rem 0;
+  }
+
+  .guepp-homepage .hero-logo {
+    font-size: clamp(4.4rem, 21vw, 6.4rem);
+  }
+
+  .guepp-homepage .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .guepp-homepage .service-card p {
+    min-height: 0;
+  }
+
+  .guepp-homepage .approach {
+    border-radius: 1.4rem;
+  }
+
+  .guepp-homepage .approach::after {
+    right: 0;
+    bottom: -2rem;
+    font-size: 10rem;
+  }
+
+  .guepp-homepage .contact-band {
+    border-radius: 1.3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:has(.guepp-homepage) {
+    scroll-behavior: auto;
+  }
+
+  .guepp-homepage *,
+  .guepp-homepage *::before,
+  .guepp-homepage *::after {
+    transition-duration: .01ms !important;
+  }
+}

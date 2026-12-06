@@ -21,8 +21,8 @@ const datos={
 const redes={
   instagram:"https://www.instagram.com/gamaindumentaria2025/",
   whatsapp:"https://wa.me/5493571311438",
-  ubicacion:"https://maps.app.goo.gl/pmBHk2nAepsDEnxm6",
-  calificar:"https://g.page/r/Cel3E5iW3sFKEAI/review"
+  ubicacion:"https://maps.app.goo.gl/3c1dLc9NqUGe2hVn6",
+  calificar:"https://www.google.com/search?client=firefox-b-d&hs=KL0&sca_esv=cd31abf341a22df9&sxsrf=APpeQnvQEUxHWaoHhrydG2y5lYZKb595Dw:1785194245166&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_-AmOpY-pzwLqQx2QC3J3iZFHhWXGAym0ucQzdDQkwqa66Gziy8-DPvxM7MXnDUAeJiTzNUZxlrJ4xbGhzV8cZhFmWq74HZpf9B9Jf6tsqoQUCfdlA%3D%3D&q=GAMA+Indumentaria+Opiniones&sa=X&ved=2ahUKEwi39tnm_vOVAxVyA7kGHcTdDkwQ0bkNegQIOhAH&biw=1525&bih=740&dpr=0.9"
  
 }
 
