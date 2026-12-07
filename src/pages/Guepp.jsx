@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Megafono from "../assets/guepp/Megafono.png";
 import "./Guepp.css";
 
 const Guepp = () => {
@@ -20,6 +21,7 @@ const Guepp = () => {
       <nav className="navbar navbar-expand-lg site-nav sticky-top">
         <div className="container">
           <a className="navbar-brand" href="/">
+            <img className="navbar-logo" src={Megafono} alt="GUEPP" />
             <span className="brand">
               GÜEPP<span className="bang">!</span>
             </span>

@@ -91,6 +91,17 @@
   color: var(--orange);
 }
 
+.guepp-homepage .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.guepp-homepage .navbar-logo {
+  width: 60px;
+  height: auto;
+}
+
 .guepp-homepage .nav-link {
   color: var(--ink) !important;
   font-weight: 800;
